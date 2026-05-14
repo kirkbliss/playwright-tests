@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: sans-serif; background: #f0f2f5; }
+    header { background: #4f6ef7; color: #fff; padding: 1rem 2rem; display: flex; justify-content: space-between; align-items: center; }
+    header h1 { font-size: 1.2rem; }
+    header a { color: #fff; text-decoration: none; font-size: 0.875rem; border: 1px solid rgba(255,255,255,0.6); padding: 0.3rem 0.75rem; border-radius: 4px; }
+    header a:hover { background: rgba(255,255,255,0.15); }
+    main { padding: 2rem; }
+    .welcome { background: #fff; border-radius: 8px; padding: 1.5rem 2rem; box-shadow: 0 2px 12px rgba(0,0,0,0.08); }
+    .welcome h2 { font-size: 1.3rem; color: #333; margin-bottom: 0.5rem; }
+    .welcome p { color: #666; font-size: 0.95rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>My App</h1>
+    <a href="/logout" data-testid="logout-button">Logout</a>
+  </header>
+  <main>
+    <div class="welcome">
+      <h2 data-testid="welcome-message">Welcome, <%= username %>!</h2>
+      <p>You are successfully logged in. This is your dashboard.</p>
+    </div>
+  </main>
+</body>
+</html>

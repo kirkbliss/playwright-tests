@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "password": "$2b$10$cSeGSxBzD6pnNOZqWHVmO.DgOPuiKalSwPNNoNPDK.0DzaxkVKlMS"
+  },
+  {
+    "id": 2,
+    "username": "testuser",
+    "password": "$2b$10$ZE9mBh5ekJAiaSnlHyNBi.4nwHrgejJppA8Gy7k7LMjySKBga.pwC"
+  },
+  {
+    "id": 3,
+    "username": "viewer",
+    "password": "$2b$10$tVqTudklWjsUrx1fQlWd1euyHSR/dkUdN9GC/QiBPGVZWrgW/GbAG"
+  }
+]
