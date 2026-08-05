@@ -1,6 +1,7 @@
 import express from 'express';
 import session from 'express-session';
 import path from 'path';
+import fs from 'fs';
 import authRouter from './routes/auth';
 import dashboardRouter from './routes/dashboard';
 
@@ -17,6 +18,17 @@ app.use(session({
   saveUninitialized: false,
   cookie: { maxAge: 1000 * 60 * 60 }, // 1 hour
 }));
+
+// API endpoints
+app.get('/health', (_req, res) => {
+  res.json({ status: 'ok' });
+});
+
+app.get('/users', (_req, res) => {
+  const usersFile = path.join(__dirname, '../data/users.json');
+  const users = JSON.parse(fs.readFileSync(usersFile, 'utf-8'));
+  res.json(users);
+});
 
 app.use(authRouter);
 app.use(dashboardRouter);
